@@ -42,9 +42,8 @@ archives:
       - tar.gz
     files:
       - README.md
+      - LICENSE
       - docs/*.md
-      # LICENSE is intentionally absent until we pick a license (README says TBD).
-      # Add 'LICENSE*' here once the file exists.
 
 checksum:
   name_template: "checksums.txt"
