@@ -189,4 +189,4 @@ This repository follows a strict GitFlow:
 
 ## License
 
-TBD.
+Riced is MIT licensed — see [LICENSE](LICENSE).
