@@ -823,7 +823,7 @@ func TestApply_F17LookAndFeelComesFirst(t *testing.T) {
 		apply.Targets{HomeDir: env.Home},
 		apply.StatePath(env.Home), apply.BackupRoot(env.Home, env.Now), nil)
 
-	var lafIdx, colorIdx int = -1, -1
+	lafIdx, colorIdx := -1, -1
 	for i, a := range plan.Actions {
 		if a.Src == "apply-lookandfeel org.kde.breezedark.desktop" {
 			lafIdx = i
@@ -907,7 +907,7 @@ func TestApply_F19LookKPackageAutoDetect(t *testing.T) {
 		apply.StatePath(env.Home), apply.BackupRoot(env.Home, env.Now), nil)
 
 	// External action must precede every kde action.
-	var extIdx, firstKDEIdx int = -1, -1
+	extIdx, firstKDEIdx := -1, -1
 	for i, a := range plan.Actions {
 		if a.Kind == "external" && extIdx == -1 {
 			extIdx = i
