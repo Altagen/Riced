@@ -80,11 +80,10 @@ jobs:
         with:
           go-version-file: go.mod
           cache: true
-      # Pinned to v6: v7+ require golangci-lint v2 (config-format break).
-      # Bumping waits for a deliberate v2 migration of .golangci.yml.
-      - uses: golangci/golangci-lint-action@v6
+      # golangci-lint v2: .golangci.yml is in the v2 format (`golangci-lint migrate`).
+      - uses: golangci/golangci-lint-action@v9
         with:
-          version: v1.62
+          version: v2.5
 
   lint-toml:
     name: TOML lint
